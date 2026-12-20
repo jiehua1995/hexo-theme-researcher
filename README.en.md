@@ -6,7 +6,7 @@
   <p>
     <a href="https://hexo-theme-researcher.jiehua1995.xyz/"><img src="https://img.shields.io/badge/Live%20Demo-2F6DB3?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live Demo" /></a>
     <a href="https://github.com/jiehua1995/hexo-theme-researcher/tags"><img src="https://img.shields.io/github/v/tag/jiehua1995/hexo-theme-researcher?style=for-the-badge&label=version" alt="Version" /></a>
-    <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT%20%2B%20No--Claude-red?style=for-the-badge" alt="MIT + No-Claude License" /></a>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/license-MITNC--1.0-red?style=for-the-badge" alt="MITNC-1.0 License" /></a>
     <a href="https://github.com/jiehua1995/hexo-theme-researcher/stargazers"><img src="https://img.shields.io/github/stars/jiehua1995/hexo-theme-researcher?style=for-the-badge" alt="Stars" /></a>
   </p>
   <p>English · <a href="README.md">简体中文</a></p>
@@ -124,9 +124,9 @@ If this theme saves you time, you can buy me a coffee:
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=flat&logo=buy-me-a-coffee&logoColor=black)](https://coff.ee/fdjiehuae)
 
 ## License
-Released under the [MIT License + No-Claude Clause](LICENSE) (with an additional restriction; not an OSI-approved open-source license).
+Released under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) (source-available; not an OSI-approved open-source license).
 
 ---
 <div align="center">
-  <sub>Hexo Theme Researcher — built for the academic community, MIT + No-Claude License © 2026 Jie Hua</sub>
+  <sub>Hexo Theme Researcher — built for the academic community, MITNC-1.0 © 2026 Jie Hua</sub>
 </div>
