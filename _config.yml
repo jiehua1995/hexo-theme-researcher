@@ -2,6 +2,11 @@
 # Theme Configuration for Hexo Researcher Theme #
 #-----------------------------------------------#
 
+#--------------AI Crawler Opt-Out--------------#
+# Emit <meta name="robots" content="noai, noimageai"> and <meta name="tdm-reservation" content="1">.
+# Part of the MIT + NO CLAUDE License (MITNC-1.0). Set to false to disable the meta signals.
+ai_opt_out: true
+
 
 #--------------Basic Pictures--------------#
 # Update the pictures with your own files in the 'source/images' folder of your Hexo site and use a relative path.
